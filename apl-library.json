@@ -1,0 +1,20 @@
+{
+  "name": "onvif_zeep",
+  "package": "onvif_zeep",
+  "version": "1.0.0",
+  "title": "مكتبة onvif_zeep — مكتبة onvif للغة APL للغة APL",
+  "description": "مكتبة onvif للغة APL. كلمات عربية للغة APL تلف حزمة onvif.",
+  "entry": "onvif_zeep_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onvif_zeep"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onvif_zeep"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onvif_zeep"
+}
